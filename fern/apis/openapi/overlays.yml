@@ -1,0 +1,10 @@
+overlay: 1.0.0
+info:
+  title: 360Books server overlay
+  version: 1.0.0
+actions:
+  - target: $.servers[0]
+    update:
+      url: https://360books.in
+  - target: $.servers[0].variables
+    remove: true

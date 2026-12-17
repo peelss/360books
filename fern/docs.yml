@@ -2,7 +2,7 @@
 
 instances:
   - url: 360books.docs.buildwithfern.com
-title: 360Books | Documentation
+title: 360books
 layout:
   searchbar-placement: header
   page-width: full
