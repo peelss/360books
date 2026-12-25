@@ -2,6 +2,7 @@
 
 instances:
   - url: 360books.docs.buildwithfern.com
+    custom-domain: docs.360books.in
 title: 360books
 layout:
   searchbar-placement: header
