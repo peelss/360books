@@ -47,7 +47,7 @@ theme:
   footer-nav: minimal
 logo:
   dark: docs/assets/logo-dark.png
-  light: docs/assets/logo-light.png
+  light: assets/9217682cb759ab29c8cd177b-70d5eb11.png
   height: 20
 favicon: docs/assets/favicon.png
 css:
