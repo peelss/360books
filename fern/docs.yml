@@ -9,15 +9,10 @@ layout:
   page-width: full
   tabs-placement: header
 tabs:
-  home:
-    display-name: Docs
-    icon: home
   API Reference:
     display-name: API Reference
     icon: puzzle
 navigation:
-  - tab: home
-    layout: []
   - tab: API Reference
     layout:
       - section: Overview
