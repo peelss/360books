@@ -8,6 +8,7 @@ layout:
   searchbar-placement: header
   page-width: full
   tabs-placement: header
+  api-reference-layout: indented
 tabs:
   API Reference:
     display-name: API Reference
